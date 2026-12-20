@@ -192,15 +192,15 @@ The repository contains nine screenshots documenting the AWS implementation.
 
 | Screenshot | Description |
 |---|---|
-| [01](screenshots/01-ec2-instance-launched.png) | EC2 instance launched |
-| [02](screenshots/02-ec2-detailed-monitoring-enabled.png) | Detailed monitoring enabled |
-| [03](screenshots/03-sns-topic-created.png) | SNS topic created |
-| [04](screenshots/04-sns-email-subscription.png) | SNS email subscription |
-| [05](screenshots/05-sns-subscription-confirmed.png) | Email subscription confirmed |
-| [06](screenshots/06-cloudwatch-cpu-alarm-created.png) | CloudWatch CPU alarm created |
-| [07](screenshots/07-cloudwatch-alarm-triggered.png) | CloudWatch alarm triggered |
-| [08](screenshots/08-sns-high-cpu-email-alert.png) | SNS email alert received |
-| [09](screenshots/09-cloudwatch-alarm-returned-to-ok.png) | CloudWatch alarm returned to OK |
+| [01](screenshots/01-EC2-Instance-Launched.png) | EC2 instance launched |
+| [02](screenshots/02-EC2-Detailed-Monitoring-Enabled.png) | Detailed monitoring enabled |
+| [03](screenshots/03-SNS-Topic-Created.png) | SNS topic created |
+| [04](screenshots/04-SNS-Email-Subscription.png) | SNS email subscription |
+| [05](screenshots/05-SNS-Subscription-Confirmed.png) | Email subscription confirmed |
+| [06](screenshots/06-CloudWatch-CPU-Alarm-Created.png) | CloudWatch CPU alarm created |
+| [07](screenshots/07-CloudWatch-Alarm-Triggered.png) | CloudWatch alarm triggered |
+| [08](screenshots/08-SNS-High-CPU-Email-Alert.png) | SNS email alert received |
+| [09](screenshots/09-CloudWatch-Alarm-Returned-To-OK.png) | CloudWatch alarm returned to OK |
 
 ## 9. Repository Structure
 
@@ -219,15 +219,15 @@ AWS-EC2-CPU-Monitoring/
 │   └── testing-results.md
 │
 ├── screenshots/
-│   ├── 01-ec2-instance-launched.png
-│   ├── 02-ec2-detailed-monitoring-enabled.png
-│   ├── 03-sns-topic-created.png
-│   ├── 04-sns-email-subscription.png
-│   ├── 05-sns-subscription-confirmed.png
-│   ├── 06-cloudwatch-cpu-alarm-created.png
-│   ├── 07-cloudwatch-alarm-triggered.png
-│   ├── 08-sns-high-cpu-email-alert.png
-│   └── 09-cloudwatch-alarm-returned-to-ok.png
+│   ├── 01-EC2-Instance-Launched.png
+│   ├── 02-EC2-Detailed-Monitoring-Enabled.png
+│   ├── 03-SNS-Topic-Created.png
+│   ├── 04-SNS-Email-Subscription.png
+│   ├── 05-SNS-Subscription-Confirmed.png
+│   ├── 06-CloudWatch-CPU-Alarm-Created.png
+│   ├── 07-CloudWatch-Alarm-Triggered.png
+│   ├── 08-SNS-High-CPU-Email-Alert.png
+│   └── 09-CloudWatch-Alarm-Returned-To-OK.png
 │
 └── scripts/
     └── README.md
