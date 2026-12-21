@@ -18,26 +18,7 @@ The solution was tested by generating CPU load on the EC2 instance, triggering a
 
 ### AWS Monitoring Architecture
 
-```mermaid
-flowchart TD
-    A["Amazon EC2 Instance<br/>Amazon Linux 2023"]
-    B["Linux Stress Utility<br/>Generate CPU Load"]
-    C["Amazon CloudWatch<br/>CPUUtilization Metric"]
-    D{"CPU Utilization<br/>Greater Than 70%?"}
-    E["CloudWatch Alarm<br/>ALARM State"]
-    F["Amazon SNS<br/>HighCPUAlert Topic"]
-    G["Email Notification<br/>Gmail"]
-    H["CloudWatch Alarm<br/>OK State"]
-
-    A --> C
-    B --> A
-    C --> D
-    D -->|Yes| E
-    E --> F
-    F --> G
-    D -->|No / CPU Recovered| H
-    E -->|CPU Decreases| H
-```
+![AWS EC2 CPU Monitoring Architecture](architecture/aws-ec2-cpu-monitoring-architecture.png)
 
 **Monitoring workflow:**
 
